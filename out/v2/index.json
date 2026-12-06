@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-29T10:53:07.335Z",
+  "generatedAt": "2026-12-06T10:46:33.960Z",
   "events": [
     {
       "key": 1279,
@@ -1034,6 +1034,53 @@
             "CAM",
             "HUL",
             "SAI",
+            "ALB",
+            "ALO",
+            "STR",
+            "BOT",
+            "PER"
+          ]
+        }
+      ]
+    },
+    {
+      "key": 1302,
+      "year": 2026,
+      "round": 23,
+      "meeting": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "country": "United Arab Emirates",
+      "date": "2026-12-05T14:00:00.000Z",
+      "outline": "M25.3 21.5L27.4 21.2L29.7 21L31.7 20.7L33.6 20.2L33.8 18.8L33.4 17L32.9 15.2L30.5 13.9L28.9 12.4L29 9.8L29.4 6.5L29.3 3.9L29 1.2L28.4 0L27.5 0.1L27 0.8L26.5 2.6L25.4 5.8L24.4 8.7L23.5 11.1L22.3 14.5L21.1 18.1L19.9 21.2L19.2 23.6L19.1 24.5L19.7 24.8L20.5 24.9L20.9 26L21.3 27.4L22.5 29.4L25.3 32L27.7 34L30.6 36.1L34 37.6L35.8 38L36.9 36.7L36.4 35.3L34.2 34.5L31.2 34.2L28.7 33.1L27.6 31.1L27.5 29.9L28.3 29.2L29.8 28.9L30.2 27.7L29.1 26.2L27.3 26.3L24.9 26.7L23.2 26.2L21.7 24L21.5 22.5L21.9 21.8L23.6 21.6Z",
+      "sessions": [
+        {
+          "key": 11432,
+          "meetingKey": 1302,
+          "year": 2026,
+          "meeting": "Abu Dhabi Grand Prix",
+          "name": "Qualifying",
+          "circuit": "Yas Marina Circuit",
+          "country": "United Arab Emirates",
+          "date": "2026-12-05T14:00:00.000Z",
+          "utcOffset": "+04:00",
+          "file": "sessions/11432.json",
+          "drivers": [
+            "HAD",
+            "ANT",
+            "RUS",
+            "VER",
+            "PIA",
+            "HAM",
+            "NOR",
+            "LEC",
+            "LIN",
+            "LAW",
+            "GAS",
+            "HUL",
+            "COL",
+            "BEA",
+            "SAI",
+            "BOR",
             "ALB",
             "ALO",
             "STR",
